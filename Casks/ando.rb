@@ -1,9 +1,9 @@
 cask "ando" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.177"
-  sha256 arm:   "d08506c80a4e2bce9c3dd73a081a31e3da0bd7287b74ad13495a41b14565d792",
-         intel: "043342cde98dfe65c860178f08b110d02ba23d93ae5e6763db0c3da788291afb"
+  version "1.0.178"
+  sha256 arm:   "ae8c54ec670b137c4a22483286f2c4c1886045787faaf73d3874d1f8e6bf9a43",
+         intel: "b0e0865011208a35ef1b3a78b2e6ff8410bb045c1a30c76b36cc6d1a39c41d31"
 
   url "https://updates.ando.so/desktop/production/Ando-#{version}-#{arch}-mac.dmg"
   name "Ando"
